@@ -1,0 +1,70 @@
+slug,plz,municipality_name,canton_code,canton_name_de,relative_capital_multiplier,tax_profile,steuerfuss_info,url
+zuerich-stadt,8001,Zürich,ZH,Zürich,1,mittel,Stadt Zürich (Steuerfuss 119%),https://3acalc.ch/gemeinde/zuerich-stadt/
+winterthur,8400,Winterthur,ZH,Zürich,1.02,mittel,Stadt Winterthur (Steuerfuss 122%),https://3acalc.ch/gemeinde/winterthur/
+kilchberg-zh,8802,Kilchberg ZH,ZH,Zürich,0.79,tief,Gemeinde Kilchberg (Steuerfuss 72%),https://3acalc.ch/gemeinde/kilchberg-zh/
+rueschlikon,8803,Rüschlikon,ZH,Zürich,0.8,tief,Gemeinde Rüschlikon (Steuerfuss 75%),https://3acalc.ch/gemeinde/rueschlikon/
+kuesnacht-zh,8700,Küsnacht ZH,ZH,Zürich,0.8,tief,Gemeinde Küsnacht (Steuerfuss 73%),https://3acalc.ch/gemeinde/kuesnacht-zh/
+zollikon,8702,Zollikon,ZH,Zürich,0.82,tief,Gemeinde Zollikon (Steuerfuss 76%),https://3acalc.ch/gemeinde/zollikon/
+thalwil,8800,Thalwil,ZH,Zürich,0.85,tief,Gemeinde Thalwil (Steuerfuss 83%),https://3acalc.ch/gemeinde/thalwil/
+horgen,8810,Horgen,ZH,Zürich,0.88,tief,Gemeinde Horgen (Steuerfuss 90%),https://3acalc.ch/gemeinde/horgen/
+uster,8610,Uster,ZH,Zürich,0.99,mittel,Stadt Uster (Steuerfuss 117%),https://3acalc.ch/gemeinde/uster/
+duebendorf,8600,Dübendorf,ZH,Zürich,0.92,mittel,Stadt Dübendorf (Steuerfuss 98%),https://3acalc.ch/gemeinde/duebendorf/
+schlieren,8952,Schlieren,ZH,Zürich,0.97,mittel,Stadt Schlieren (Steuerfuss 111%),https://3acalc.ch/kanton/zuerich/
+waedenswil,8820,Wädenswil,ZH,Zürich,0.92,mittel,Stadt Wädenswil (Steuerfuss 99%),https://3acalc.ch/kanton/zuerich/
+dietikon,8953,Dietikon,ZH,Zürich,1.01,mittel,Stadt Dietikon (Steuerfuss 121%),https://3acalc.ch/kanton/zuerich/
+kloten,8302,Kloten,ZH,Zürich,0.96,mittel,Stadt Kloten (Steuerfuss 109%),https://3acalc.ch/kanton/zuerich/
+zug-stadt,6300,Zug,ZG,Zug,1,sehr-tief,Stadt Zug (tiefer Gemeindesteuerfuss),https://3acalc.ch/gemeinde/zug-stadt/
+baar,6340,Baar,ZG,Zug,0.98,sehr-tief,Gemeinde Baar (sehr tiefer Steuerfuss),https://3acalc.ch/gemeinde/baar/
+cham,6330,Cham,ZG,Zug,1.01,sehr-tief,Gemeinde Cham (tiefer Steuerfuss),https://3acalc.ch/gemeinde/cham/
+steinhausen,6312,Steinhausen,ZG,Zug,1.01,sehr-tief,Gemeinde Steinhausen,https://3acalc.ch/kanton/zug/
+walchwil,6318,Walchwil,ZG,Zug,0.97,sehr-tief,Gemeinde Walchwil (tiefster ZG-Steuerfuss),https://3acalc.ch/kanton/zug/
+wollerau,8832,Wollerau,SZ,Schwyz,0.84,sehr-tief,Bezirk Höfe / Wollerau (sehr tief),https://3acalc.ch/gemeinde/wollerau/
+freienbach,8808,Freienbach / Pfäffikon SZ,SZ,Schwyz,0.85,sehr-tief,Gemeinde Freienbach (sehr tief),https://3acalc.ch/gemeinde/freienbach/
+feusisberg,8835,Feusisberg,SZ,Schwyz,0.86,sehr-tief,Gemeinde Feusisberg (sehr tief),https://3acalc.ch/kanton/schwyz/
+schwyz-gemeinde,6430,Schwyz,SZ,Schwyz,1,tief,Hauptort Schwyz,https://3acalc.ch/kanton/schwyz/
+bern-stadt,3000,Bern,BE,Bern,1,hoch,Stadt Bern (Steueranlage 1.54),https://3acalc.ch/gemeinde/bern-stadt/
+biel-bienne,2502,Biel/Bienne,BE,Bern,1.03,hoch,Stadt Biel/Bienne (hohe Steueranlage),https://3acalc.ch/gemeinde/biel-bienne/
+thun,3600,Thun,BE,Bern,1.02,hoch,Stadt Thun (Steueranlage 1.72),https://3acalc.ch/gemeinde/thun/
+koeniz,3098,Köniz,BE,Bern,0.99,hoch,Gemeinde Köniz (Steueranlage 1.49),https://3acalc.ch/gemeinde/koeniz/
+muri-bei-bern,3074,Muri bei Bern,BE,Bern,0.9,mittel,Gemeinde Muri b. Bern (tiefe BE-Anlage),https://3acalc.ch/gemeinde/muri-bei-bern/
+burgdorf,3400,Burgdorf,BE,Bern,1.01,hoch,Stadt Burgdorf,https://3acalc.ch/kanton/bern/
+basel,4001,Basel,BS,Basel-Stadt,1,hoch,Stadt Basel (Kanton Basel-Stadt),https://3acalc.ch/gemeinde/basel/
+riehen,4125,Riehen,BS,Basel-Stadt,0.94,mittel,Gemeinde Riehen (BS),https://3acalc.ch/gemeinde/riehen/
+liestal,4410,Liestal,BL,Basel-Landschaft,1,hoch,Stadt Liestal (BL),https://3acalc.ch/gemeinde/liestal/
+allschwil,4123,Allschwil,BL,Basel-Landschaft,0.97,hoch,Gemeinde Allschwil (BL),https://3acalc.ch/kanton/basel-landschaft/
+binningen,4102,Binningen,BL,Basel-Landschaft,0.93,mittel,Gemeinde Binningen (BL),https://3acalc.ch/kanton/basel-landschaft/
+genf-stadt,1201,Genf / Genève,GE,Genf,1,hoch,Ville de Genève (Centimes add. 45.5),https://3acalc.ch/gemeinde/genf-stadt/
+carouge,1227,Carouge,GE,Genf,0.96,hoch,Commune de Carouge (GE),https://3acalc.ch/gemeinde/carouge/
+cologny,1223,Cologny,GE,Genf,0.89,mittel,Commune de Cologny (tiefster GE-Fuss),https://3acalc.ch/gemeinde/cologny/
+vernier,1214,Vernier,GE,Genf,1.02,hoch,Commune de Vernier (GE),https://3acalc.ch/kanton/genf/
+lausanne,1003,Lausanne,VD,Waadt,1,hoch,Ville de Lausanne (Taux 78.5%),https://3acalc.ch/gemeinde/lausanne/
+nyon,1260,Nyon,VD,Waadt,0.93,hoch,Commune de Nyon (VD),https://3acalc.ch/gemeinde/nyon/
+morges,1110,Morges,VD,Waadt,0.94,hoch,Commune de Morges (VD),https://3acalc.ch/gemeinde/morges/
+montreux,1820,Montreux,VD,Waadt,0.95,hoch,Commune de Montreux (VD),https://3acalc.ch/kanton/waadt/
+vevey,1800,Vevey,VD,Waadt,0.98,hoch,Commune de Vevey (VD),https://3acalc.ch/kanton/waadt/
+yverdon-les-bains,1400,Yverdon-les-Bains,VD,Waadt,1.01,hoch,Yverdon-les-Bains (VD),https://3acalc.ch/kanton/waadt/
+aarau,5000,Aarau,AG,Aargau,1,mittel,Stadt Aarau (AG),https://3acalc.ch/gemeinde/aarau/
+baden,5400,Baden,AG,Aargau,0.97,mittel,Stadt Baden (AG),https://3acalc.ch/gemeinde/baden/
+wettingen,5430,Wettingen,AG,Aargau,0.98,mittel,Gemeinde Wettingen (AG),https://3acalc.ch/kanton/aargau/
+lenzburg,5600,Lenzburg,AG,Aargau,0.99,mittel,Stadt Lenzburg (AG),https://3acalc.ch/kanton/aargau/
+luzern-stadt,6003,Luzern,LU,Luzern,1,tief,Stadt Luzern (LU),https://3acalc.ch/gemeinde/luzern-stadt/
+meggen,6045,Meggen,LU,Luzern,0.85,sehr-tief,Gemeinde Meggen (tiefster LU-Steuerfuss),https://3acalc.ch/gemeinde/meggen/
+kriens,6010,Kriens,LU,Luzern,1.04,tief,Stadt Kriens (LU),https://3acalc.ch/kanton/luzern/
+emmen,6020,Emmen,LU,Luzern,1.05,tief,Gemeinde Emmen (LU),https://3acalc.ch/kanton/luzern/
+st-gallen-stadt,9000,St. Gallen,SG,St. Gallen,1,mittel,Stadt St. Gallen (SG),https://3acalc.ch/gemeinde/st-gallen-stadt/
+rapperswil-jona,8640,Rapperswil-Jona,SG,St. Gallen,0.87,tief,Stadt Rapperswil-Jona (tiefer SG-Fuss),https://3acalc.ch/gemeinde/rapperswil-jona/
+wil-sg,9500,Wil SG,SG,St. Gallen,0.96,mittel,Stadt Wil (SG),https://3acalc.ch/kanton/st-gallen/
+lugano,6900,Lugano,TI,Tessin,0.94,mittel,Città di Lugano (Moltiplicatore 77%),https://3acalc.ch/gemeinde/lugano/
+bellinzona,6500,Bellinzona,TI,Tessin,1,hoch,Bellinzona (TI),https://3acalc.ch/gemeinde/bellinzona/
+locarno,6600,Locarno,TI,Tessin,0.99,hoch,Locarno (TI),https://3acalc.ch/kanton/tessin/
+freiburg-stadt,1700,Freiburg / Fribourg,FR,Freiburg,1,hoch,Stadt Freiburg (FR),https://3acalc.ch/gemeinde/freiburg-stadt/
+sitten-sion,1950,Sitten / Sion,VS,Wallis,1,mittel,Stadt Sitten / Sion (VS),https://3acalc.ch/gemeinde/sitten-sion/
+chur,7000,Chur,GR,Graubünden,1,mittel,Stadt Chur (GR),https://3acalc.ch/gemeinde/chur/
+neuenburg-stadt,2000,Neuenburg / Neuchâtel,NE,Neuenburg,1,hoch,Stadt Neuenburg (NE),https://3acalc.ch/gemeinde/neuenburg-stadt/
+schaffhausen-stadt,8200,Schaffhausen,SH,Schaffhausen,1,mittel,Stadt Schaffhausen (SH),https://3acalc.ch/gemeinde/schaffhausen-stadt/
+frauenfeld,8500,Frauenfeld,TG,Thurgau,1,mittel,Stadt Frauenfeld (TG),https://3acalc.ch/gemeinde/frauenfeld/
+kreuzlingen,8280,Kreuzlingen,TG,Thurgau,0.97,mittel,Stadt Kreuzlingen (TG),https://3acalc.ch/kanton/thurgau/
+solothurn-stadt,4500,Solothurn,SO,Solothurn,1,hoch,Stadt Solothurn (SO),https://3acalc.ch/gemeinde/solothurn-stadt/
+olten,4600,Olten,SO,Solothurn,0.99,hoch,Stadt Olten (SO),https://3acalc.ch/kanton/solothurn/
+stans,6370,Stans,NW,Nidwalden,1,sehr-tief,Stans (NW),https://3acalc.ch/kanton/nidwalden/
+sarnen,6060,Sarnen,OW,Obwalden,1,sehr-tief,Sarnen (OW),https://3acalc.ch/kanton/obwalden/

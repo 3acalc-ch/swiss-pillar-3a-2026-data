@@ -1,0 +1,1975 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_name": "Swiss Pillar 3a Retroactive Buy-In & Cantonal Marginal Tax Benchmark (2026–2027)",
+  "publisher": {
+    "name": "3aCalc.ch",
+    "url": "https://3acalc.ch/",
+    "disclaimer": "Independent simulation dataset; not affiliated with ESTV or BSV."
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "last_verified": "2026-12-02",
+  "official_sources": [
+    "https://www.bsv.admin.ch/de/beitrag-3-sauele",
+    "https://www.admin.ch/de/newnsb/6ck3kzVxBNQ4"
+  ],
+  "statutory_limits": {
+    "2025": {
+      "year": 2025,
+      "withPK": 7258,
+      "withoutPK": 36288,
+      "retroCap": 7258,
+      "gapEligible": true
+    },
+    "2026": {
+      "year": 2026,
+      "withPK": 7258,
+      "withoutPK": 36288,
+      "retroCap": 7258,
+      "gapEligible": true
+    },
+    "2027": {
+      "year": 2027,
+      "withPK": 7373,
+      "withoutPK": 36864,
+      "retroCap": 7373,
+      "gapEligible": true
+    }
+  },
+  "bvv3_rules": {
+    "first_gap_year": 2025,
+    "first_buy_in_year": 2026,
+    "lookback_years": 10,
+    "requires_full_current_year_first": true,
+    "single_payment_per_gap_year": true
+  },
+  "coverage": {
+    "cantons_count": 26,
+    "municipalities_count": 69,
+    "income_curve_points_per_canton": 7
+  },
+  "cantons": [
+    {
+      "code": "ZH",
+      "slug": "zuerich",
+      "name_de": "Zürich",
+      "name_fr": "Zurich",
+      "name_en": "Zurich",
+      "capital_de": "Stadt Zürich",
+      "region": "Deutschschweiz",
+      "tax_tier": "mittel",
+      "capital_withdrawal_tax_100k_pct": 5,
+      "church_tax_addon_pp": 1.6,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 16.5,
+          "married": 11.2
+        },
+        {
+          "income": 80000,
+          "single": 23.4,
+          "married": 16.5
+        },
+        {
+          "income": 100000,
+          "single": 26.8,
+          "married": 19.6
+        },
+        {
+          "income": 120000,
+          "single": 29.8,
+          "married": 22.8
+        },
+        {
+          "income": 150000,
+          "single": 33.4,
+          "married": 26.9
+        },
+        {
+          "income": 200000,
+          "single": 36.8,
+          "married": 31.4
+        },
+        {
+          "income": 300000,
+          "single": 39.2,
+          "married": 36.5
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/zuerich/"
+    },
+    {
+      "code": "BE",
+      "slug": "bern",
+      "name_de": "Bern",
+      "name_fr": "Berne",
+      "name_en": "Bern",
+      "capital_de": "Stadt Bern",
+      "region": "Zweisprachig",
+      "tax_tier": "hoch",
+      "capital_withdrawal_tax_100k_pct": 6.8,
+      "church_tax_addon_pp": 2.1,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 22.8,
+          "married": 15.6
+        },
+        {
+          "income": 80000,
+          "single": 29.5,
+          "married": 22.1
+        },
+        {
+          "income": 100000,
+          "single": 32.8,
+          "married": 25.4
+        },
+        {
+          "income": 120000,
+          "single": 35.4,
+          "married": 28.6
+        },
+        {
+          "income": 150000,
+          "single": 38.2,
+          "married": 32.4
+        },
+        {
+          "income": 200000,
+          "single": 40.5,
+          "married": 36.2
+        },
+        {
+          "income": 300000,
+          "single": 41.8,
+          "married": 39.6
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/bern/"
+    },
+    {
+      "code": "ZG",
+      "slug": "zug",
+      "name_de": "Zug",
+      "name_fr": "Zoug",
+      "name_en": "Zug",
+      "capital_de": "Stadt Zug",
+      "region": "Deutschschweiz",
+      "tax_tier": "tief",
+      "capital_withdrawal_tax_100k_pct": 3.1,
+      "church_tax_addon_pp": 0.9,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 10.2,
+          "married": 7.4
+        },
+        {
+          "income": 80000,
+          "single": 14.5,
+          "married": 10.6
+        },
+        {
+          "income": 100000,
+          "single": 16.8,
+          "married": 12.8
+        },
+        {
+          "income": 120000,
+          "single": 18.9,
+          "married": 15.1
+        },
+        {
+          "income": 150000,
+          "single": 21.4,
+          "married": 17.8
+        },
+        {
+          "income": 200000,
+          "single": 22.8,
+          "married": 20.4
+        },
+        {
+          "income": 300000,
+          "single": 23.4,
+          "married": 22.2
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/zug/"
+    },
+    {
+      "code": "GE",
+      "slug": "genf",
+      "name_de": "Genf",
+      "name_fr": "Genève",
+      "name_en": "Geneva",
+      "capital_de": "Genf",
+      "region": "Romandie",
+      "tax_tier": "hoch",
+      "capital_withdrawal_tax_100k_pct": 6.4,
+      "church_tax_addon_pp": 0,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 21.6,
+          "married": 14.2
+        },
+        {
+          "income": 80000,
+          "single": 29.8,
+          "married": 21.8
+        },
+        {
+          "income": 100000,
+          "single": 33.6,
+          "married": 25.9
+        },
+        {
+          "income": 120000,
+          "single": 36.8,
+          "married": 29.4
+        },
+        {
+          "income": 150000,
+          "single": 40.2,
+          "married": 33.8
+        },
+        {
+          "income": 200000,
+          "single": 43.1,
+          "married": 38
+        },
+        {
+          "income": 300000,
+          "single": 44.8,
+          "married": 41.5
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/genf/"
+    },
+    {
+      "code": "VD",
+      "slug": "waadt",
+      "name_de": "Waadt",
+      "name_fr": "Vaud",
+      "name_en": "Vaud",
+      "capital_de": "Lausanne",
+      "region": "Romandie",
+      "tax_tier": "hoch",
+      "capital_withdrawal_tax_100k_pct": 6.5,
+      "church_tax_addon_pp": 0,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 23.2,
+          "married": 15.8
+        },
+        {
+          "income": 80000,
+          "single": 30.6,
+          "married": 22.8
+        },
+        {
+          "income": 100000,
+          "single": 34.1,
+          "married": 26.5
+        },
+        {
+          "income": 120000,
+          "single": 36.9,
+          "married": 29.8
+        },
+        {
+          "income": 150000,
+          "single": 39.6,
+          "married": 33.9
+        },
+        {
+          "income": 200000,
+          "single": 41.5,
+          "married": 37.5
+        },
+        {
+          "income": 300000,
+          "single": 42.4,
+          "married": 40.2
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/waadt/"
+    },
+    {
+      "code": "BS",
+      "slug": "basel-stadt",
+      "name_de": "Basel-Stadt",
+      "name_fr": "Bâle-Ville",
+      "name_en": "Basel-City",
+      "capital_de": "Basel",
+      "region": "Deutschschweiz",
+      "tax_tier": "hoch",
+      "capital_withdrawal_tax_100k_pct": 5.9,
+      "church_tax_addon_pp": 1.5,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 22,
+          "married": 15
+        },
+        {
+          "income": 80000,
+          "single": 28.4,
+          "married": 21.4
+        },
+        {
+          "income": 100000,
+          "single": 31.6,
+          "married": 24.8
+        },
+        {
+          "income": 120000,
+          "single": 34.2,
+          "married": 28
+        },
+        {
+          "income": 150000,
+          "single": 36.8,
+          "married": 31.8
+        },
+        {
+          "income": 200000,
+          "single": 39.4,
+          "married": 35.6
+        },
+        {
+          "income": 300000,
+          "single": 40.9,
+          "married": 38.8
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/basel-stadt/"
+    },
+    {
+      "code": "BL",
+      "slug": "basel-landschaft",
+      "name_de": "Basel-Landschaft",
+      "name_fr": "Bâle-Campagne",
+      "name_en": "Basel-Landschaft",
+      "capital_de": "Liestal",
+      "region": "Deutschschweiz",
+      "tax_tier": "hoch",
+      "capital_withdrawal_tax_100k_pct": 6.4,
+      "church_tax_addon_pp": 1.8,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 21.2,
+          "married": 14.8
+        },
+        {
+          "income": 80000,
+          "single": 28.6,
+          "married": 21.6
+        },
+        {
+          "income": 100000,
+          "single": 32.1,
+          "married": 25
+        },
+        {
+          "income": 120000,
+          "single": 34.9,
+          "married": 28.4
+        },
+        {
+          "income": 150000,
+          "single": 37.8,
+          "married": 32.2
+        },
+        {
+          "income": 200000,
+          "single": 40.2,
+          "married": 36.1
+        },
+        {
+          "income": 300000,
+          "single": 41.6,
+          "married": 39.2
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/basel-landschaft/"
+    },
+    {
+      "code": "AG",
+      "slug": "aargau",
+      "name_de": "Aargau",
+      "name_fr": "Argovie",
+      "name_en": "Aargau",
+      "capital_de": "Aarau",
+      "region": "Deutschschweiz",
+      "tax_tier": "mittel",
+      "capital_withdrawal_tax_100k_pct": 4.8,
+      "church_tax_addon_pp": 1.6,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 17.8,
+          "married": 12.1
+        },
+        {
+          "income": 80000,
+          "single": 24.4,
+          "married": 17.6
+        },
+        {
+          "income": 100000,
+          "single": 27.6,
+          "married": 20.8
+        },
+        {
+          "income": 120000,
+          "single": 30.4,
+          "married": 23.9
+        },
+        {
+          "income": 150000,
+          "single": 33.2,
+          "married": 27.6
+        },
+        {
+          "income": 200000,
+          "single": 35.8,
+          "married": 31.4
+        },
+        {
+          "income": 300000,
+          "single": 37.2,
+          "married": 34.9
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/aargau/"
+    },
+    {
+      "code": "SG",
+      "slug": "st-gallen",
+      "name_de": "St. Gallen",
+      "name_fr": "Saint-Gall",
+      "name_en": "St. Gallen",
+      "capital_de": "St. Gallen",
+      "region": "Deutschschweiz",
+      "tax_tier": "mittel",
+      "capital_withdrawal_tax_100k_pct": 5.5,
+      "church_tax_addon_pp": 1.9,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 19.6,
+          "married": 13.4
+        },
+        {
+          "income": 80000,
+          "single": 26.8,
+          "married": 19.6
+        },
+        {
+          "income": 100000,
+          "single": 30.1,
+          "married": 22.9
+        },
+        {
+          "income": 120000,
+          "single": 32.8,
+          "married": 26.1
+        },
+        {
+          "income": 150000,
+          "single": 35.4,
+          "married": 29.8
+        },
+        {
+          "income": 200000,
+          "single": 37.6,
+          "married": 33.4
+        },
+        {
+          "income": 300000,
+          "single": 38.8,
+          "married": 36.2
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/st-gallen/"
+    },
+    {
+      "code": "LU",
+      "slug": "luzern",
+      "name_de": "Luzern",
+      "name_fr": "Lucerne",
+      "name_en": "Lucerne",
+      "capital_de": "Stadt Luzern",
+      "region": "Deutschschweiz",
+      "tax_tier": "tief",
+      "capital_withdrawal_tax_100k_pct": 4.5,
+      "church_tax_addon_pp": 1.5,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 15.8,
+          "married": 10.9
+        },
+        {
+          "income": 80000,
+          "single": 21.8,
+          "married": 15.8
+        },
+        {
+          "income": 100000,
+          "single": 24.6,
+          "married": 18.6
+        },
+        {
+          "income": 120000,
+          "single": 27.1,
+          "married": 21.4
+        },
+        {
+          "income": 150000,
+          "single": 29.8,
+          "married": 24.9
+        },
+        {
+          "income": 200000,
+          "single": 31.8,
+          "married": 28.2
+        },
+        {
+          "income": 300000,
+          "single": 32.9,
+          "married": 30.8
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/luzern/"
+    },
+    {
+      "code": "SZ",
+      "slug": "schwyz",
+      "name_de": "Schwyz",
+      "name_fr": "Schwytz",
+      "name_en": "Schwyz",
+      "capital_de": "Schwyz",
+      "region": "Deutschschweiz",
+      "tax_tier": "tief",
+      "capital_withdrawal_tax_100k_pct": 3.4,
+      "church_tax_addon_pp": 1,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 11.4,
+          "married": 8.2
+        },
+        {
+          "income": 80000,
+          "single": 16,
+          "married": 11.8
+        },
+        {
+          "income": 100000,
+          "single": 18.4,
+          "married": 14.1
+        },
+        {
+          "income": 120000,
+          "single": 20.5,
+          "married": 16.4
+        },
+        {
+          "income": 150000,
+          "single": 22.8,
+          "married": 19.2
+        },
+        {
+          "income": 200000,
+          "single": 24.4,
+          "married": 21.8
+        },
+        {
+          "income": 300000,
+          "single": 25.1,
+          "married": 23.6
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/schwyz/"
+    },
+    {
+      "code": "TI",
+      "slug": "tessin",
+      "name_de": "Tessin",
+      "name_fr": "Tessin",
+      "name_en": "Ticino",
+      "capital_de": "Bellinzona",
+      "region": "Tessin",
+      "tax_tier": "hoch",
+      "capital_withdrawal_tax_100k_pct": 5.8,
+      "church_tax_addon_pp": 0,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 19.4,
+          "married": 13
+        },
+        {
+          "income": 80000,
+          "single": 27.6,
+          "married": 20.2
+        },
+        {
+          "income": 100000,
+          "single": 31.2,
+          "married": 24.1
+        },
+        {
+          "income": 120000,
+          "single": 34.4,
+          "married": 27.6
+        },
+        {
+          "income": 150000,
+          "single": 37.6,
+          "married": 31.8
+        },
+        {
+          "income": 200000,
+          "single": 40,
+          "married": 35.8
+        },
+        {
+          "income": 300000,
+          "single": 41.2,
+          "married": 38.9
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/tessin/"
+    },
+    {
+      "code": "TG",
+      "slug": "thurgau",
+      "name_de": "Thurgau",
+      "name_fr": "Thurgovie",
+      "name_en": "Thurgau",
+      "capital_de": "Frauenfeld",
+      "region": "Deutschschweiz",
+      "tax_tier": "mittel",
+      "capital_withdrawal_tax_100k_pct": 4.9,
+      "church_tax_addon_pp": 1.7,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 18,
+          "married": 12.6
+        },
+        {
+          "income": 80000,
+          "single": 24.8,
+          "married": 18.2
+        },
+        {
+          "income": 100000,
+          "single": 27.9,
+          "married": 21.4
+        },
+        {
+          "income": 120000,
+          "single": 30.6,
+          "married": 24.4
+        },
+        {
+          "income": 150000,
+          "single": 33.4,
+          "married": 28
+        },
+        {
+          "income": 200000,
+          "single": 35.6,
+          "married": 31.6
+        },
+        {
+          "income": 300000,
+          "single": 36.8,
+          "married": 34.5
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/thurgau/"
+    },
+    {
+      "code": "SO",
+      "slug": "solothurn",
+      "name_de": "Solothurn",
+      "name_fr": "Soleure",
+      "name_en": "Solothurn",
+      "capital_de": "Solothurn",
+      "region": "Deutschschweiz",
+      "tax_tier": "hoch",
+      "capital_withdrawal_tax_100k_pct": 5.7,
+      "church_tax_addon_pp": 1.8,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 21,
+          "married": 14.6
+        },
+        {
+          "income": 80000,
+          "single": 27.9,
+          "married": 21
+        },
+        {
+          "income": 100000,
+          "single": 31.2,
+          "married": 24.3
+        },
+        {
+          "income": 120000,
+          "single": 33.9,
+          "married": 27.5
+        },
+        {
+          "income": 150000,
+          "single": 36.6,
+          "married": 31.2
+        },
+        {
+          "income": 200000,
+          "single": 38.6,
+          "married": 34.8
+        },
+        {
+          "income": 300000,
+          "single": 39.8,
+          "married": 37.5
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/solothurn/"
+    },
+    {
+      "code": "FR",
+      "slug": "freiburg",
+      "name_de": "Freiburg",
+      "name_fr": "Fribourg",
+      "name_en": "Fribourg",
+      "capital_de": "Freiburg",
+      "region": "Zweisprachig",
+      "tax_tier": "hoch",
+      "capital_withdrawal_tax_100k_pct": 6.2,
+      "church_tax_addon_pp": 1.7,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 21.8,
+          "married": 14.9
+        },
+        {
+          "income": 80000,
+          "single": 28.9,
+          "married": 21.6
+        },
+        {
+          "income": 100000,
+          "single": 32.4,
+          "married": 25.1
+        },
+        {
+          "income": 120000,
+          "single": 35.1,
+          "married": 28.4
+        },
+        {
+          "income": 150000,
+          "single": 37.9,
+          "married": 32.1
+        },
+        {
+          "income": 200000,
+          "single": 39.9,
+          "married": 35.8
+        },
+        {
+          "income": 300000,
+          "single": 41,
+          "married": 38.6
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/freiburg/"
+    },
+    {
+      "code": "VS",
+      "slug": "wallis",
+      "name_de": "Wallis",
+      "name_fr": "Valais",
+      "name_en": "Valais",
+      "capital_de": "Sitten",
+      "region": "Zweisprachig",
+      "tax_tier": "mittel",
+      "capital_withdrawal_tax_100k_pct": 5.4,
+      "church_tax_addon_pp": 0,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 18.8,
+          "married": 12.8
+        },
+        {
+          "income": 80000,
+          "single": 26.2,
+          "married": 19.2
+        },
+        {
+          "income": 100000,
+          "single": 29.8,
+          "married": 22.8
+        },
+        {
+          "income": 120000,
+          "single": 32.9,
+          "married": 26.2
+        },
+        {
+          "income": 150000,
+          "single": 36.1,
+          "married": 30.2
+        },
+        {
+          "income": 200000,
+          "single": 38.6,
+          "married": 34.4
+        },
+        {
+          "income": 300000,
+          "single": 39.9,
+          "married": 37.4
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/wallis/"
+    },
+    {
+      "code": "GR",
+      "slug": "graubuenden",
+      "name_de": "Graubünden",
+      "name_fr": "Grisons",
+      "name_en": "Graubünden",
+      "capital_de": "Chur",
+      "region": "Deutschschweiz",
+      "tax_tier": "mittel",
+      "capital_withdrawal_tax_100k_pct": 4.7,
+      "church_tax_addon_pp": 1.7,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 18.2,
+          "married": 12.4
+        },
+        {
+          "income": 80000,
+          "single": 25,
+          "married": 18.2
+        },
+        {
+          "income": 100000,
+          "single": 28.4,
+          "married": 21.6
+        },
+        {
+          "income": 120000,
+          "single": 31.2,
+          "married": 24.8
+        },
+        {
+          "income": 150000,
+          "single": 34.1,
+          "married": 28.5
+        },
+        {
+          "income": 200000,
+          "single": 36.4,
+          "married": 32.2
+        },
+        {
+          "income": 300000,
+          "single": 37.8,
+          "married": 35.1
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/graubuenden/"
+    },
+    {
+      "code": "NE",
+      "slug": "neuenburg",
+      "name_de": "Neuenburg",
+      "name_fr": "Neuchâtel",
+      "name_en": "Neuchâtel",
+      "capital_de": "Neuenburg",
+      "region": "Romandie",
+      "tax_tier": "hoch",
+      "capital_withdrawal_tax_100k_pct": 6.3,
+      "church_tax_addon_pp": 0,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 23.4,
+          "married": 16
+        },
+        {
+          "income": 80000,
+          "single": 31.2,
+          "married": 23.4
+        },
+        {
+          "income": 100000,
+          "single": 34.8,
+          "married": 27.1
+        },
+        {
+          "income": 120000,
+          "single": 37.6,
+          "married": 30.4
+        },
+        {
+          "income": 150000,
+          "single": 40.4,
+          "married": 34.2
+        },
+        {
+          "income": 200000,
+          "single": 42.2,
+          "married": 37.8
+        },
+        {
+          "income": 300000,
+          "single": 43,
+          "married": 40.4
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/neuenburg/"
+    },
+    {
+      "code": "SH",
+      "slug": "schaffhausen",
+      "name_de": "Schaffhausen",
+      "name_fr": "Schaffhouse",
+      "name_en": "Schaffhausen",
+      "capital_de": "Schaffhausen",
+      "region": "Deutschschweiz",
+      "tax_tier": "mittel",
+      "capital_withdrawal_tax_100k_pct": 4.3,
+      "church_tax_addon_pp": 1.5,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 17,
+          "married": 11.8
+        },
+        {
+          "income": 80000,
+          "single": 23.6,
+          "married": 17.2
+        },
+        {
+          "income": 100000,
+          "single": 26.8,
+          "married": 20.2
+        },
+        {
+          "income": 120000,
+          "single": 29.5,
+          "married": 23.2
+        },
+        {
+          "income": 150000,
+          "single": 32.2,
+          "married": 26.8
+        },
+        {
+          "income": 200000,
+          "single": 34.4,
+          "married": 30.2
+        },
+        {
+          "income": 300000,
+          "single": 35.5,
+          "married": 33
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/schaffhausen/"
+    },
+    {
+      "code": "AR",
+      "slug": "appenzell-ausserrhoden",
+      "name_de": "Appenzell Ausserrhoden",
+      "name_fr": "Appenzell Rhodes-Extérieures",
+      "name_en": "Appenzell Ausserrhoden",
+      "capital_de": "Herisau",
+      "region": "Deutschschweiz",
+      "tax_tier": "mittel",
+      "capital_withdrawal_tax_100k_pct": 5,
+      "church_tax_addon_pp": 1.6,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 18.5,
+          "married": 12.9
+        },
+        {
+          "income": 80000,
+          "single": 25.1,
+          "married": 18.4
+        },
+        {
+          "income": 100000,
+          "single": 28.2,
+          "married": 21.5
+        },
+        {
+          "income": 120000,
+          "single": 30.9,
+          "married": 24.5
+        },
+        {
+          "income": 150000,
+          "single": 33.6,
+          "married": 28.1
+        },
+        {
+          "income": 200000,
+          "single": 35.8,
+          "married": 31.6
+        },
+        {
+          "income": 300000,
+          "single": 37,
+          "married": 34.4
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/appenzell-ausserrhoden/"
+    },
+    {
+      "code": "AI",
+      "slug": "appenzell-innerrhoden",
+      "name_de": "Appenzell Innerrhoden",
+      "name_fr": "Appenzell Rhodes-Intérieures",
+      "name_en": "Appenzell Innerrhoden",
+      "capital_de": "Appenzell",
+      "region": "Deutschschweiz",
+      "tax_tier": "tief",
+      "capital_withdrawal_tax_100k_pct": 3.6,
+      "church_tax_addon_pp": 1.2,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 12.8,
+          "married": 9
+        },
+        {
+          "income": 80000,
+          "single": 17.8,
+          "married": 13
+        },
+        {
+          "income": 100000,
+          "single": 20.2,
+          "married": 15.4
+        },
+        {
+          "income": 120000,
+          "single": 22.4,
+          "married": 17.8
+        },
+        {
+          "income": 150000,
+          "single": 24.8,
+          "married": 20.8
+        },
+        {
+          "income": 200000,
+          "single": 26.6,
+          "married": 23.6
+        },
+        {
+          "income": 300000,
+          "single": 27.6,
+          "married": 25.8
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/appenzell-innerrhoden/"
+    },
+    {
+      "code": "GL",
+      "slug": "glarus",
+      "name_de": "Glarus",
+      "name_fr": "Glaris",
+      "name_en": "Glarus",
+      "capital_de": "Glarus",
+      "region": "Deutschschweiz",
+      "tax_tier": "mittel",
+      "capital_withdrawal_tax_100k_pct": 4.8,
+      "church_tax_addon_pp": 1.5,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 18,
+          "married": 12.6
+        },
+        {
+          "income": 80000,
+          "single": 24.4,
+          "married": 17.9
+        },
+        {
+          "income": 100000,
+          "single": 27.4,
+          "married": 20.9
+        },
+        {
+          "income": 120000,
+          "single": 30,
+          "married": 23.8
+        },
+        {
+          "income": 150000,
+          "single": 32.8,
+          "married": 27.2
+        },
+        {
+          "income": 200000,
+          "single": 34.9,
+          "married": 30.8
+        },
+        {
+          "income": 300000,
+          "single": 36,
+          "married": 33.6
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/glarus/"
+    },
+    {
+      "code": "NW",
+      "slug": "nidwalden",
+      "name_de": "Nidwalden",
+      "name_fr": "Nidwald",
+      "name_en": "Nidwalden",
+      "capital_de": "Stans",
+      "region": "Deutschschweiz",
+      "tax_tier": "tief",
+      "capital_withdrawal_tax_100k_pct": 3.5,
+      "church_tax_addon_pp": 1.1,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 12.4,
+          "married": 8.8
+        },
+        {
+          "income": 80000,
+          "single": 17.2,
+          "married": 12.6
+        },
+        {
+          "income": 100000,
+          "single": 19.6,
+          "married": 14.9
+        },
+        {
+          "income": 120000,
+          "single": 21.8,
+          "married": 17.2
+        },
+        {
+          "income": 150000,
+          "single": 24.2,
+          "married": 20.2
+        },
+        {
+          "income": 200000,
+          "single": 26,
+          "married": 23
+        },
+        {
+          "income": 300000,
+          "single": 26.8,
+          "married": 25
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/nidwalden/"
+    },
+    {
+      "code": "OW",
+      "slug": "obwalden",
+      "name_de": "Obwalden",
+      "name_fr": "Obwald",
+      "name_en": "Obwalden",
+      "capital_de": "Sarnen",
+      "region": "Deutschschweiz",
+      "tax_tier": "tief",
+      "capital_withdrawal_tax_100k_pct": 3.7,
+      "church_tax_addon_pp": 1.1,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 13,
+          "married": 9.4
+        },
+        {
+          "income": 80000,
+          "single": 17.6,
+          "married": 13
+        },
+        {
+          "income": 100000,
+          "single": 19.9,
+          "married": 15.2
+        },
+        {
+          "income": 120000,
+          "single": 22,
+          "married": 17.5
+        },
+        {
+          "income": 150000,
+          "single": 24.4,
+          "married": 20.4
+        },
+        {
+          "income": 200000,
+          "single": 26.1,
+          "married": 23.1
+        },
+        {
+          "income": 300000,
+          "single": 26.9,
+          "married": 25.1
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/obwalden/"
+    },
+    {
+      "code": "UR",
+      "slug": "uri",
+      "name_de": "Uri",
+      "name_fr": "Uri",
+      "name_en": "Uri",
+      "capital_de": "Altdorf",
+      "region": "Deutschschweiz",
+      "tax_tier": "tief",
+      "capital_withdrawal_tax_100k_pct": 4.1,
+      "church_tax_addon_pp": 1.3,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 15,
+          "married": 10.6
+        },
+        {
+          "income": 80000,
+          "single": 19.8,
+          "married": 14.6
+        },
+        {
+          "income": 100000,
+          "single": 22.1,
+          "married": 16.9
+        },
+        {
+          "income": 120000,
+          "single": 24.2,
+          "married": 19.2
+        },
+        {
+          "income": 150000,
+          "single": 26.6,
+          "married": 22.2
+        },
+        {
+          "income": 200000,
+          "single": 28.4,
+          "married": 25.1
+        },
+        {
+          "income": 300000,
+          "single": 29.2,
+          "married": 27.2
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/uri/"
+    },
+    {
+      "code": "JU",
+      "slug": "jura",
+      "name_de": "Jura",
+      "name_fr": "Jura",
+      "name_en": "Jura",
+      "capital_de": "Delsberg",
+      "region": "Romandie",
+      "tax_tier": "hoch",
+      "capital_withdrawal_tax_100k_pct": 6.4,
+      "church_tax_addon_pp": 1.6,
+      "marginal_tax_curve": [
+        {
+          "income": 50000,
+          "single": 22.4,
+          "married": 15.4
+        },
+        {
+          "income": 80000,
+          "single": 29.8,
+          "married": 22.4
+        },
+        {
+          "income": 100000,
+          "single": 33.4,
+          "married": 26
+        },
+        {
+          "income": 120000,
+          "single": 36.2,
+          "married": 29.2
+        },
+        {
+          "income": 150000,
+          "single": 39,
+          "married": 33
+        },
+        {
+          "income": 200000,
+          "single": 41,
+          "married": 36.6
+        },
+        {
+          "income": 300000,
+          "single": 42.1,
+          "married": 39.4
+        }
+      ],
+      "url": "https://3acalc.ch/kanton/jura/"
+    }
+  ],
+  "municipalities": [
+    {
+      "slug": "zuerich-stadt",
+      "plz": "8001",
+      "name": "Zürich",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Zürich (Steuerfuss 119%)"
+    },
+    {
+      "slug": "winterthur",
+      "plz": "8400",
+      "name": "Winterthur",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 1.02,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Winterthur (Steuerfuss 122%)"
+    },
+    {
+      "slug": "kilchberg-zh",
+      "plz": "8802",
+      "name": "Kilchberg ZH",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 0.79,
+      "tax_profile": "tief",
+      "steuerfuss_info": "Gemeinde Kilchberg (Steuerfuss 72%)"
+    },
+    {
+      "slug": "rueschlikon",
+      "plz": "8803",
+      "name": "Rüschlikon",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 0.8,
+      "tax_profile": "tief",
+      "steuerfuss_info": "Gemeinde Rüschlikon (Steuerfuss 75%)"
+    },
+    {
+      "slug": "kuesnacht-zh",
+      "plz": "8700",
+      "name": "Küsnacht ZH",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 0.8,
+      "tax_profile": "tief",
+      "steuerfuss_info": "Gemeinde Küsnacht (Steuerfuss 73%)"
+    },
+    {
+      "slug": "zollikon",
+      "plz": "8702",
+      "name": "Zollikon",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 0.82,
+      "tax_profile": "tief",
+      "steuerfuss_info": "Gemeinde Zollikon (Steuerfuss 76%)"
+    },
+    {
+      "slug": "thalwil",
+      "plz": "8800",
+      "name": "Thalwil",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 0.85,
+      "tax_profile": "tief",
+      "steuerfuss_info": "Gemeinde Thalwil (Steuerfuss 83%)"
+    },
+    {
+      "slug": "horgen",
+      "plz": "8810",
+      "name": "Horgen",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 0.88,
+      "tax_profile": "tief",
+      "steuerfuss_info": "Gemeinde Horgen (Steuerfuss 90%)"
+    },
+    {
+      "slug": "uster",
+      "plz": "8610",
+      "name": "Uster",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 0.99,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Uster (Steuerfuss 117%)"
+    },
+    {
+      "slug": "duebendorf",
+      "plz": "8600",
+      "name": "Dübendorf",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 0.92,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Dübendorf (Steuerfuss 98%)"
+    },
+    {
+      "slug": "schlieren",
+      "plz": "8952",
+      "name": "Schlieren",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 0.97,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Schlieren (Steuerfuss 111%)"
+    },
+    {
+      "slug": "waedenswil",
+      "plz": "8820",
+      "name": "Wädenswil",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 0.92,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Wädenswil (Steuerfuss 99%)"
+    },
+    {
+      "slug": "dietikon",
+      "plz": "8953",
+      "name": "Dietikon",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 1.01,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Dietikon (Steuerfuss 121%)"
+    },
+    {
+      "slug": "kloten",
+      "plz": "8302",
+      "name": "Kloten",
+      "canton_code": "ZH",
+      "relative_capital_multiplier": 0.96,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Kloten (Steuerfuss 109%)"
+    },
+    {
+      "slug": "zug-stadt",
+      "plz": "6300",
+      "name": "Zug",
+      "canton_code": "ZG",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "sehr-tief",
+      "steuerfuss_info": "Stadt Zug (tiefer Gemeindesteuerfuss)"
+    },
+    {
+      "slug": "baar",
+      "plz": "6340",
+      "name": "Baar",
+      "canton_code": "ZG",
+      "relative_capital_multiplier": 0.98,
+      "tax_profile": "sehr-tief",
+      "steuerfuss_info": "Gemeinde Baar (sehr tiefer Steuerfuss)"
+    },
+    {
+      "slug": "cham",
+      "plz": "6330",
+      "name": "Cham",
+      "canton_code": "ZG",
+      "relative_capital_multiplier": 1.01,
+      "tax_profile": "sehr-tief",
+      "steuerfuss_info": "Gemeinde Cham (tiefer Steuerfuss)"
+    },
+    {
+      "slug": "steinhausen",
+      "plz": "6312",
+      "name": "Steinhausen",
+      "canton_code": "ZG",
+      "relative_capital_multiplier": 1.01,
+      "tax_profile": "sehr-tief",
+      "steuerfuss_info": "Gemeinde Steinhausen"
+    },
+    {
+      "slug": "walchwil",
+      "plz": "6318",
+      "name": "Walchwil",
+      "canton_code": "ZG",
+      "relative_capital_multiplier": 0.97,
+      "tax_profile": "sehr-tief",
+      "steuerfuss_info": "Gemeinde Walchwil (tiefster ZG-Steuerfuss)"
+    },
+    {
+      "slug": "wollerau",
+      "plz": "8832",
+      "name": "Wollerau",
+      "canton_code": "SZ",
+      "relative_capital_multiplier": 0.84,
+      "tax_profile": "sehr-tief",
+      "steuerfuss_info": "Bezirk Höfe / Wollerau (sehr tief)"
+    },
+    {
+      "slug": "freienbach",
+      "plz": "8808",
+      "name": "Freienbach / Pfäffikon SZ",
+      "canton_code": "SZ",
+      "relative_capital_multiplier": 0.85,
+      "tax_profile": "sehr-tief",
+      "steuerfuss_info": "Gemeinde Freienbach (sehr tief)"
+    },
+    {
+      "slug": "feusisberg",
+      "plz": "8835",
+      "name": "Feusisberg",
+      "canton_code": "SZ",
+      "relative_capital_multiplier": 0.86,
+      "tax_profile": "sehr-tief",
+      "steuerfuss_info": "Gemeinde Feusisberg (sehr tief)"
+    },
+    {
+      "slug": "schwyz-gemeinde",
+      "plz": "6430",
+      "name": "Schwyz",
+      "canton_code": "SZ",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "tief",
+      "steuerfuss_info": "Hauptort Schwyz"
+    },
+    {
+      "slug": "bern-stadt",
+      "plz": "3000",
+      "name": "Bern",
+      "canton_code": "BE",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Stadt Bern (Steueranlage 1.54)"
+    },
+    {
+      "slug": "biel-bienne",
+      "plz": "2502",
+      "name": "Biel/Bienne",
+      "canton_code": "BE",
+      "relative_capital_multiplier": 1.03,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Stadt Biel/Bienne (hohe Steueranlage)"
+    },
+    {
+      "slug": "thun",
+      "plz": "3600",
+      "name": "Thun",
+      "canton_code": "BE",
+      "relative_capital_multiplier": 1.02,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Stadt Thun (Steueranlage 1.72)"
+    },
+    {
+      "slug": "koeniz",
+      "plz": "3098",
+      "name": "Köniz",
+      "canton_code": "BE",
+      "relative_capital_multiplier": 0.99,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Gemeinde Köniz (Steueranlage 1.49)"
+    },
+    {
+      "slug": "muri-bei-bern",
+      "plz": "3074",
+      "name": "Muri bei Bern",
+      "canton_code": "BE",
+      "relative_capital_multiplier": 0.9,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Gemeinde Muri b. Bern (tiefe BE-Anlage)"
+    },
+    {
+      "slug": "burgdorf",
+      "plz": "3400",
+      "name": "Burgdorf",
+      "canton_code": "BE",
+      "relative_capital_multiplier": 1.01,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Stadt Burgdorf"
+    },
+    {
+      "slug": "basel",
+      "plz": "4001",
+      "name": "Basel",
+      "canton_code": "BS",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Stadt Basel (Kanton Basel-Stadt)"
+    },
+    {
+      "slug": "riehen",
+      "plz": "4125",
+      "name": "Riehen",
+      "canton_code": "BS",
+      "relative_capital_multiplier": 0.94,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Gemeinde Riehen (BS)"
+    },
+    {
+      "slug": "liestal",
+      "plz": "4410",
+      "name": "Liestal",
+      "canton_code": "BL",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Stadt Liestal (BL)"
+    },
+    {
+      "slug": "allschwil",
+      "plz": "4123",
+      "name": "Allschwil",
+      "canton_code": "BL",
+      "relative_capital_multiplier": 0.97,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Gemeinde Allschwil (BL)"
+    },
+    {
+      "slug": "binningen",
+      "plz": "4102",
+      "name": "Binningen",
+      "canton_code": "BL",
+      "relative_capital_multiplier": 0.93,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Gemeinde Binningen (BL)"
+    },
+    {
+      "slug": "genf-stadt",
+      "plz": "1201",
+      "name": "Genf / Genève",
+      "canton_code": "GE",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Ville de Genève (Centimes add. 45.5)"
+    },
+    {
+      "slug": "carouge",
+      "plz": "1227",
+      "name": "Carouge",
+      "canton_code": "GE",
+      "relative_capital_multiplier": 0.96,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Commune de Carouge (GE)"
+    },
+    {
+      "slug": "cologny",
+      "plz": "1223",
+      "name": "Cologny",
+      "canton_code": "GE",
+      "relative_capital_multiplier": 0.89,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Commune de Cologny (tiefster GE-Fuss)"
+    },
+    {
+      "slug": "vernier",
+      "plz": "1214",
+      "name": "Vernier",
+      "canton_code": "GE",
+      "relative_capital_multiplier": 1.02,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Commune de Vernier (GE)"
+    },
+    {
+      "slug": "lausanne",
+      "plz": "1003",
+      "name": "Lausanne",
+      "canton_code": "VD",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Ville de Lausanne (Taux 78.5%)"
+    },
+    {
+      "slug": "nyon",
+      "plz": "1260",
+      "name": "Nyon",
+      "canton_code": "VD",
+      "relative_capital_multiplier": 0.93,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Commune de Nyon (VD)"
+    },
+    {
+      "slug": "morges",
+      "plz": "1110",
+      "name": "Morges",
+      "canton_code": "VD",
+      "relative_capital_multiplier": 0.94,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Commune de Morges (VD)"
+    },
+    {
+      "slug": "montreux",
+      "plz": "1820",
+      "name": "Montreux",
+      "canton_code": "VD",
+      "relative_capital_multiplier": 0.95,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Commune de Montreux (VD)"
+    },
+    {
+      "slug": "vevey",
+      "plz": "1800",
+      "name": "Vevey",
+      "canton_code": "VD",
+      "relative_capital_multiplier": 0.98,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Commune de Vevey (VD)"
+    },
+    {
+      "slug": "yverdon-les-bains",
+      "plz": "1400",
+      "name": "Yverdon-les-Bains",
+      "canton_code": "VD",
+      "relative_capital_multiplier": 1.01,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Yverdon-les-Bains (VD)"
+    },
+    {
+      "slug": "aarau",
+      "plz": "5000",
+      "name": "Aarau",
+      "canton_code": "AG",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Aarau (AG)"
+    },
+    {
+      "slug": "baden",
+      "plz": "5400",
+      "name": "Baden",
+      "canton_code": "AG",
+      "relative_capital_multiplier": 0.97,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Baden (AG)"
+    },
+    {
+      "slug": "wettingen",
+      "plz": "5430",
+      "name": "Wettingen",
+      "canton_code": "AG",
+      "relative_capital_multiplier": 0.98,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Gemeinde Wettingen (AG)"
+    },
+    {
+      "slug": "lenzburg",
+      "plz": "5600",
+      "name": "Lenzburg",
+      "canton_code": "AG",
+      "relative_capital_multiplier": 0.99,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Lenzburg (AG)"
+    },
+    {
+      "slug": "luzern-stadt",
+      "plz": "6003",
+      "name": "Luzern",
+      "canton_code": "LU",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "tief",
+      "steuerfuss_info": "Stadt Luzern (LU)"
+    },
+    {
+      "slug": "meggen",
+      "plz": "6045",
+      "name": "Meggen",
+      "canton_code": "LU",
+      "relative_capital_multiplier": 0.85,
+      "tax_profile": "sehr-tief",
+      "steuerfuss_info": "Gemeinde Meggen (tiefster LU-Steuerfuss)"
+    },
+    {
+      "slug": "kriens",
+      "plz": "6010",
+      "name": "Kriens",
+      "canton_code": "LU",
+      "relative_capital_multiplier": 1.04,
+      "tax_profile": "tief",
+      "steuerfuss_info": "Stadt Kriens (LU)"
+    },
+    {
+      "slug": "emmen",
+      "plz": "6020",
+      "name": "Emmen",
+      "canton_code": "LU",
+      "relative_capital_multiplier": 1.05,
+      "tax_profile": "tief",
+      "steuerfuss_info": "Gemeinde Emmen (LU)"
+    },
+    {
+      "slug": "st-gallen-stadt",
+      "plz": "9000",
+      "name": "St. Gallen",
+      "canton_code": "SG",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt St. Gallen (SG)"
+    },
+    {
+      "slug": "rapperswil-jona",
+      "plz": "8640",
+      "name": "Rapperswil-Jona",
+      "canton_code": "SG",
+      "relative_capital_multiplier": 0.87,
+      "tax_profile": "tief",
+      "steuerfuss_info": "Stadt Rapperswil-Jona (tiefer SG-Fuss)"
+    },
+    {
+      "slug": "wil-sg",
+      "plz": "9500",
+      "name": "Wil SG",
+      "canton_code": "SG",
+      "relative_capital_multiplier": 0.96,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Wil (SG)"
+    },
+    {
+      "slug": "lugano",
+      "plz": "6900",
+      "name": "Lugano",
+      "canton_code": "TI",
+      "relative_capital_multiplier": 0.94,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Città di Lugano (Moltiplicatore 77%)"
+    },
+    {
+      "slug": "bellinzona",
+      "plz": "6500",
+      "name": "Bellinzona",
+      "canton_code": "TI",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Bellinzona (TI)"
+    },
+    {
+      "slug": "locarno",
+      "plz": "6600",
+      "name": "Locarno",
+      "canton_code": "TI",
+      "relative_capital_multiplier": 0.99,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Locarno (TI)"
+    },
+    {
+      "slug": "freiburg-stadt",
+      "plz": "1700",
+      "name": "Freiburg / Fribourg",
+      "canton_code": "FR",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Stadt Freiburg (FR)"
+    },
+    {
+      "slug": "sitten-sion",
+      "plz": "1950",
+      "name": "Sitten / Sion",
+      "canton_code": "VS",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Sitten / Sion (VS)"
+    },
+    {
+      "slug": "chur",
+      "plz": "7000",
+      "name": "Chur",
+      "canton_code": "GR",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Chur (GR)"
+    },
+    {
+      "slug": "neuenburg-stadt",
+      "plz": "2000",
+      "name": "Neuenburg / Neuchâtel",
+      "canton_code": "NE",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Stadt Neuenburg (NE)"
+    },
+    {
+      "slug": "schaffhausen-stadt",
+      "plz": "8200",
+      "name": "Schaffhausen",
+      "canton_code": "SH",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Schaffhausen (SH)"
+    },
+    {
+      "slug": "frauenfeld",
+      "plz": "8500",
+      "name": "Frauenfeld",
+      "canton_code": "TG",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Frauenfeld (TG)"
+    },
+    {
+      "slug": "kreuzlingen",
+      "plz": "8280",
+      "name": "Kreuzlingen",
+      "canton_code": "TG",
+      "relative_capital_multiplier": 0.97,
+      "tax_profile": "mittel",
+      "steuerfuss_info": "Stadt Kreuzlingen (TG)"
+    },
+    {
+      "slug": "solothurn-stadt",
+      "plz": "4500",
+      "name": "Solothurn",
+      "canton_code": "SO",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Stadt Solothurn (SO)"
+    },
+    {
+      "slug": "olten",
+      "plz": "4600",
+      "name": "Olten",
+      "canton_code": "SO",
+      "relative_capital_multiplier": 0.99,
+      "tax_profile": "hoch",
+      "steuerfuss_info": "Stadt Olten (SO)"
+    },
+    {
+      "slug": "stans",
+      "plz": "6370",
+      "name": "Stans",
+      "canton_code": "NW",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "sehr-tief",
+      "steuerfuss_info": "Stans (NW)"
+    },
+    {
+      "slug": "sarnen",
+      "plz": "6060",
+      "name": "Sarnen",
+      "canton_code": "OW",
+      "relative_capital_multiplier": 1,
+      "tax_profile": "sehr-tief",
+      "steuerfuss_info": "Sarnen (OW)"
+    }
+  ]
+}

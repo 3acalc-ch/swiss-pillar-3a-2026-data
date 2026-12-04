@@ -1,0 +1,20 @@
+{
+  "name": "swiss-pillar-3a-2026-data",
+  "version": "1.0.0",
+  "description": "Open dataset and zero-dependency TypeScript tax calculation engine for Swiss Pillar 3a (BVV 3) 2026–2027 retroactive buy-ins across all 26 cantons and 69 municipalities.",
+  "type": "module",
+  "main": "src/taxEngine.ts",
+  "scripts": {
+    "example": "node src/taxEngine.ts"
+  },
+  "keywords": [
+    "switzerland",
+    "pillar-3a",
+    "bvv3",
+    "tax-calculator",
+    "open-data",
+    "personal-finance"
+  ],
+  "homepage": "https://3acalc.ch/en/",
+  "license": "MIT"
+}
